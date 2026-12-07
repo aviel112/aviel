@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>אביאל עמירה | מאמן כושר שמתאמן איתך בראשון לציון</title>
+<meta name="description" content="אימון אחד על אחד במכון בראשון לציון. אביאל מתאמן יחד איתך, בונה תפריט ותוכנית אישיים ומלווה באפליקציה.">
+<meta property="og:title" content="אביאל עמירה | המאמן שמתאמן איתך">
+<meta property="og:description" content="אימון אחד על אחד במכון בראשון לציון, תפריט ותוכנית אישיים ומעקב באפליקציה.">
+<meta property="og:image" content="img/hero.jpg">
+<meta name="theme-color" content="#000000">
+<link rel="preload" as="image" href="img/hero.jpg">
+<style>
+:root{--bg:#000;--fg:#fff;--mut:#8e8e93;--soft:#121214;--soft2:#1c1c1e;--gold:#c9a35a;--goldA:#d4b06a;--goldB:#b8924a;--gut:max(20px,env(safe-area-inset-right));--gutL:max(20px,env(safe-area-inset-left))}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--fg);font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","SF Hebrew","Segoe UI","Arial Hebrew",Arial,sans-serif;font-size:17px;line-height:1.5}
+img,video{display:block;max-width:100%}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:6px}
+.skip{position:absolute;right:12px;top:-60px;background:var(--fg);color:#000;padding:10px 14px;border-radius:10px;z-index:9;font-weight:600}
+.skip:focus{top:12px}
+.wrap{max-width:1080px;margin:0 auto;padding-right:var(--gut);padding-left:var(--gutL)}
+
+/* header */
+header{position:fixed;inset:0 0 auto;z-index:5;padding-top:env(safe-area-inset-top);transition:background .25s}
+header.on{background:rgba(0,0,0,.86);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:16px;height:60px}
+.brand{text-decoration:none;font-weight:700;font-size:18px;letter-spacing:-.01em}
+nav ul{list-style:none;display:flex;gap:26px;font-size:15px}
+nav a{text-decoration:none;color:#e5e5ea}
+nav a:hover{color:var(--fg)}
+.ic{all:unset;cursor:pointer;display:inline-flex;align-items:center;gap:8px;font-size:15px;font-weight:600;text-decoration:none}
+.ic svg{width:24px;height:24px}
+@media (max-width:760px){nav{display:none}}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;overflow:hidden}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.35) 0%,rgba(0,0,0,0) 30%,rgba(0,0,0,.55) 62%,#000 100%)}
+.hero .wrap{position:relative;z-index:1;width:100%;padding-bottom:calc(44px + env(safe-area-inset-bottom))}
+.eyebrow{color:#d1d1d6;font-size:15px;margin-bottom:12px}
+h1{font-size:clamp(38px,8vw,72px);line-height:1.03;letter-spacing:-.025em;font-weight:800;max-width:12ch;text-wrap:balance}
+.lead{color:#d1d1d6;font-size:clamp(17px,2.2vw,20px);max-width:34ch;margin-top:16px}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px;align-items:center}
+.gold{all:unset;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:10px;background:linear-gradient(180deg,var(--goldA),var(--goldB));color:#111;font-weight:700;font-size:17px;padding:16px 26px;border-radius:999px;text-decoration:none}
+.gold:hover{filter:brightness(1.06)}
+.ghost{display:inline-flex;align-items:center;padding:16px 8px;color:var(--fg);font-weight:600;text-decoration:none;font-size:16px}
+.ghost:after{content:"";width:7px;height:7px;border-left:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);margin-right:10px}
+@media (min-width:900px){
+  .hero{align-items:center}
+  .hero img{width:58%;left:0;right:auto;object-position:50% 25%}
+  .hero:after{background:linear-gradient(270deg,#000 42%,rgba(0,0,0,.75) 52%,rgba(0,0,0,0) 72%),linear-gradient(0deg,#000 0%,rgba(0,0,0,0) 25%)}
+  .hero .wrap{padding-bottom:0}
+}
+
+/* facts */
+.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;padding-block:28px 8px}
+.facts div{text-align:center}
+.facts b{display:block;font-size:clamp(20px,3.2vw,28px);letter-spacing:-.01em}
+.facts span{color:var(--mut);font-size:13.5px}
+@media (max-width:560px){.facts{grid-template-columns:repeat(2,1fr);row-gap:22px}}
+
+section{padding-block:72px 8px}
+h2{font-size:clamp(28px,4.6vw,44px);line-height:1.1;letter-spacing:-.02em;font-weight:800;text-wrap:balance}
+.sub{color:var(--mut);margin-top:10px;max-width:46ch}
+
+/* results */
+.rail{display:grid;grid-auto-flow:column;grid-auto-columns:min(72vw,280px);gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:26px var(--gut) 10px var(--gutL);margin:0 calc(-1*var(--gut)) 0 calc(-1*var(--gutL));scrollbar-width:none}
+.rail::-webkit-scrollbar{display:none}
+@media (min-width:1100px){.rail{grid-auto-flow:row;grid-template-columns:repeat(5,1fr);overflow:visible;margin:0;padding-inline:0}}
+.res{scroll-snap-align:start;position:relative}
+.res button{all:unset;cursor:pointer;display:block;position:relative;width:100%;aspect-ratio:9/16;border-radius:22px;overflow:hidden;background:var(--soft2)}
+.res img,.res video{width:100%;height:100%;object-fit:cover}
+.res .play{position:absolute;inset:auto auto 14px 14px;width:52px;height:52px;border-radius:50%;background:rgba(0,0,0,.55);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);display:grid;place-items:center}
+.res .play svg{width:20px;height:20px;margin-left:3px}
+.res h3{font-size:17px;margin-top:12px}
+.res p{color:var(--mut);font-size:14.5px}
+
+/* different */
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:36px;margin-top:34px}
+.three .n{color:var(--gold);font-weight:700;font-size:15px;letter-spacing:.04em}
+.three h3{font-size:21px;margin:6px 0 6px;letter-spacing:-.01em}
+.three p{color:var(--mut);font-size:16px}
+@media (max-width:760px){.three{grid-template-columns:1fr;gap:28px}}
+
+/* steps */
+.steps{list-style:none;margin-top:30px;display:grid;gap:0;counter-reset:s}
+.steps li{counter-increment:s;display:grid;grid-template-columns:54px 1fr;gap:4px 14px;padding:20px 0}
+.steps li+li{box-shadow:0 -1px 0 #1f1f22}
+.steps li:before{content:counter(s);grid-row:span 2;width:40px;height:40px;border-radius:50%;background:var(--soft2);display:grid;place-items:center;font-weight:700;font-size:16px}
+.steps b{font-size:19px}
+.steps span{color:var(--mut);font-size:16px}
+
+/* about */
+.about{display:grid;grid-template-columns:1fr 1.1fr;gap:44px;align-items:center}
+.about img{border-radius:26px;aspect-ratio:4/5;object-fit:cover;width:100%}
+.about p{color:#d1d1d6;margin-top:16px;max-width:44ch}
+@media (max-width:760px){.about{grid-template-columns:1fr;gap:26px}}
+
+/* guides */
+.guides{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-top:28px}
+.guides a{text-decoration:none}
+.guides img{border-radius:16px;aspect-ratio:3/4;object-fit:cover;width:100%;background:var(--soft2)}
+.guides span{display:block;font-size:15px;margin-top:10px;font-weight:600}
+@media (max-width:900px){.guides{grid-template-columns:repeat(2,1fr)}}
+
+/* faq */
+.faq{margin-top:26px;max-width:760px}
+.faq details{padding:4px 0;box-shadow:0 1px 0 #1f1f22}
+.faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 0;font-size:18px;font-weight:600}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:after{content:"";flex:none;width:9px;height:9px;border-left:2px solid var(--mut);border-bottom:2px solid var(--mut);transform:rotate(-45deg);transition:transform .2s}
+.faq details[open] summary:after{transform:rotate(135deg)}
+.faq p{color:var(--mut);padding:0 0 18px;max-width:60ch}
+
+/* final */
+.final{text-align:center;padding-block:96px 80px}
+.final h2{max-width:18ch;margin:0 auto}
+.final .sub{margin:12px auto 28px}
+footer{padding-block:28px calc(28px + env(safe-area-inset-bottom));color:var(--mut);font-size:14px;box-shadow:0 -1px 0 #1f1f22}
+footer .wrap{display:flex;flex-wrap:wrap;gap:14px 26px;justify-content:space-between;align-items:center}
+footer nav ul{display:flex;gap:20px;flex-wrap:wrap}
+footer nav{display:block}
+footer a{color:#d1d1d6;text-decoration:none}
+
+/* floating whatsapp on phones */
+.fab{position:fixed;left:max(16px,env(safe-area-inset-left));bottom:calc(16px + env(safe-area-inset-bottom));z-index:6;width:58px;height:58px;border-radius:50%;background:linear-gradient(180deg,var(--goldA),var(--goldB));color:#111;display:grid;place-items:center;box-shadow:0 6px 20px rgba(0,0,0,.5);opacity:0;transform:translateY(10px);transition:.25s;pointer-events:none}
+.fab.on{opacity:1;transform:none;pointer-events:auto}
+.fab svg{width:28px;height:28px}
+@media (min-width:900px){.fab{display:none}}
+@media (max-width:899px){footer{padding-bottom:calc(96px + env(safe-area-inset-bottom))}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">דילוג לתוכן</a>
+
+<header id="hd">
+  <div class="wrap bar">
+    <a class="brand" href="#top">אביאל עמירה</a>
+    <nav aria-label="ניווט ראשי"><ul>
+      <li><a href="#results">תוצאות</a></li>
+      <li><a href="#how">איך זה עובד</a></li>
+      <li><a href="#about">עליי</a></li>
+      <li><a href="#guides">מדריכים</a></li>
+      <li><a href="#faq">שאלות</a></li>
+    </ul></nav>
+    <a class="ic wa" data-w="header" href="https://wa.me/972537718200" aria-label="לכתוב לאביאל בוואטסאפ">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 20.5l1.3-4.2A8.5 8.5 0 1 1 8 19.4z"/><path d="M9 8.6c.2 1.9 1.9 4.6 4.6 5.6l1.2-1.1 1.8.8c-.3 1.1-1.2 1.6-2.2 1.4-3-.6-5.6-3.3-6.2-6.2-.2-1 .4-1.9 1.4-2.2l.8 1.8z"/></svg>
+    </a>
+  </div>
+</header>
+
+<main id="main">
+  <div class="hero" id="top">
+    <img src="img/hero.jpg" alt="אביאל עמירה מתאמן עם משקולת במכון" fetchpriority="high">
+    <div class="wrap">
+      <p class="eyebrow">מאמן כושר ותזונה, ראשון לציון</p>
+      <h1>לא מאמן אותך מהצד. מתאמן איתך.</h1>
+      <p class="lead">אימון אחד על אחד במכון, תפריט ותוכנית שבנויים בשבילך, ומעקב יומי באפליקציה.</p>
+      <div class="btns">
+        <a class="gold wa" data-w="hero" href="https://wa.me/972537718200">לשיחה איתי בוואטסאפ</a>
+        <a class="ghost" href="#results">לראות תוצאות</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap facts" role="list">
+    <div role="listitem"><b>WNBF Pro</b><span>מתחרה בפיתוח גוף טבעי</span></div>
+    <div role="listitem"><b>1 על 1</b><span>מתאמן איתך במכון</span></div>
+    <div role="listitem"><b>ראשון לציון</b><span>מקום קבוע</span></div>
+    <div role="listitem"><b>אפליקציה</b><span>תפריט, תוכנית ומעקב</span></div>
+  </div>
+
+  <section id="results" class="wrap" aria-labelledby="h-res">
+    <h2 id="h-res">התוצאות מדברות.</h2>
+    <p class="sub">מתאמנים אמיתיים מספרים בעצמם מה השתנה. לוחצים על סרטון כדי לשמוע.</p>
+    <div class="rail">
+      <article class="res"><button data-v="v/shahar.mp4" aria-label="לנגן את הסרטון של שחר"><img src="img/r-shahar.jpg" alt="שחר אחרי התהליך" loading="lazy"><span class="play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="#fff"><path d="M7 4.5v15l12-7.5z"/></svg></span></button><h3>שחר</h3><p>קוביות בשלושה חודשים</p></article>
+      <article class="res"><button data-v="v/nil.mp4" aria-label="לנגן את הסרטון של ניל"><img src="img/r-nil.jpg" alt="ניל אחרי התהליך" loading="lazy"><span class="play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="#fff"><path d="M7 4.5v15l12-7.5z"/></svg></span></button><h3>ניל</h3><p>ממשקל עודף לקוביות</p></article>
+      <article class="res"><button data-v="v/yuval.mp4" aria-label="לנגן את הסרטון של יובל"><img src="img/r-yuval.jpg" alt="יובל מתאמן במכון" loading="lazy"><span class="play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="#fff"><path d="M7 4.5v15l12-7.5z"/></svg></span></button><h3>יובל</h3><p>שנה של מסה</p></article>
+      <article class="res"><button data-v="v/noa.mp4" aria-label="לנגן את הסרטון של נועה"><img src="img/r-noa.jpg" alt="נועה לפני ואחרי" loading="lazy"><span class="play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="#fff"><path d="M7 4.5v15l12-7.5z"/></svg></span></button><h3>נועה</h3><p>תוצאות לפני הטיסה</p></article>
+      <article class="res"><button data-v="v/daniel.mp4" aria-label="לנגן את הסרטון של דניאל"><img src="img/r-daniel.jpg" alt="דניאל בתחילת הדרך" loading="lazy"><span class="play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="#fff"><path d="M7 4.5v15l12-7.5z"/></svg></span></button><h3>דניאל</h3><p>התחיל ב־105.5 ק״ג</p></article>
+    </div>
+  </section>
+
+  <section class="wrap" aria-labelledby="h-diff">
+    <h2 id="h-diff">מה שונה כאן.</h2>
+    <div class="three">
+      <div><span class="n">01</span><h3>מתאמן איתך בפועל</h3><p>לא נותן תוכנית ונעלם. אני לידך בכל סט, במכון, ומתאמן יחד איתך.</p></div>
+      <div><span class="n">02</span><h3>תוכנית שלך, לא תבנית</h3><p>חיטוב, מסה או כוח. התוכנית נבנית לפי המטרה ומתעדכנת לפי ההתקדמות.</p></div>
+      <div><span class="n">03</span><h3>תזונה צמודה</h3><p>תפריט אישי עם אוכל שאוהבים, ומעקב באפליקציה כדי שלא נאבד אף שבוע.</p></div>
+    </div>
+  </section>
+
+  <section id="how" class="wrap" aria-labelledby="h-how">
+    <h2 id="h-how">איך זה עובד.</h2>
+    <ol class="steps">
+      <li><b>כותבים לי בוואטסאפ</b><span>ההודעה כבר מוכנה, רק לשלוח. אני חוזר אישית.</span></li>
+      <li><b>שיחת היכרות</b><span>מה המטרה, מה השגרה, מה ניסית עד היום. בלי התחייבות.</span></li>
+      <li><b>תפריט ותוכנית באפליקציה</b><span>הכול נבנה בשבילך ונכנס לאפליקציה האישית שלך.</span></li>
+      <li><b>מתאמנים יחד</b><span>במכון, אחד על אחד, ובודקים התקדמות כל שבוע.</span></li>
+    </ol>
+  </section>
+
+  <section id="about" class="wrap about" aria-labelledby="h-about">
+    <img src="img/about.jpg" alt="אביאל עמירה במכון" loading="lazy">
+    <div>
+      <h2 id="h-about">נעים מאוד, אביאל.</h2>
+      <p>אני מתחרה בפיתוח גוף טבעי ברמת מקצוענים (WNBF Pro), ומאמן בראשון לציון.</p>
+      <p>בניתי שיטה פשוטה: במקום לעמוד מהצד עם שעון, אני מתאמן יחד איתך. כשמישהו מתאמן לידך, קשה לוותר, וזה מה שעושה את ההבדל.</p>
+      <p>ברשתות אני מראה בדיוק כמה זה עולה, כמה חלבון יש בכל דבר ומה באמת עובד. אותה גישה בדיוק בליווי.</p>
+    </div>
+  </section>
+
+  <section id="guides" class="wrap" aria-labelledby="h-guides">
+    <h2 id="h-guides">מדריכים חינם.</h2>
+    <p class="sub">חמישה מדריכים שכתבתי. פותחים ישר מכאן, בלי הרשמה.</p>
+    <div class="guides">
+      <a href="https://aviel112.github.io/go/#t=f&id=1JzypaxowKkMKYZPaKp81Y19SfiwvjB1C&k=site&n=קונים חכם בסופר&s=site"><img src="img/g-super.jpg" alt="" loading="lazy"><span>קונים חכם בסופר</span></a>
+      <a href="https://aviel112.github.io/go/#t=f&id=11zwBDuoIwqC82TlWEOfSlvhHobMFjrHy&k=site&n=5 הטעויות שעוצרות ירידה&s=site"><img src="img/g-mistakes.jpg" alt="" loading="lazy"><span>5 הטעויות שעוצרות ירידה</span></a>
+      <a href="https://aviel112.github.io/go/#t=f&id=142rbNYwQNvFXNyh1q8N_EymRoIuaMxnB&k=site&n=אוכל בריא שמשמין&s=site"><img src="img/g-traps.jpg" alt="" loading="lazy"><span>אוכל בריא שמשמין</span></a>
+      <a href="https://aviel112.github.io/go/#t=f&id=13pWUf90gVgacjjAfCacDVvTy7AFPuouL&k=site&n=בלי בולשיט&s=site"><img src="img/g-truth.jpg" alt="" loading="lazy"><span>בלי בולשיט</span></a>
+      <a href="https://aviel112.github.io/go/#t=f&id=1PqjuF2aHYs0i4kPYnc8SjyQQAXHMFlP0&k=site&n=מדריך התוספים&s=site"><img src="img/g-supp.jpg" alt="" loading="lazy"><span>מדריך התוספים</span></a>
+    </div>
+  </section>
+
+  <section id="faq" class="wrap" aria-labelledby="h-faq">
+    <h2 id="h-faq">שאלות שחוזרות.</h2>
+    <div class="faq">
+      <details><summary>כמה זה עולה?</summary><p>700 ₪ לחודש, וזה כולל אימונים משותפים במכון, תוכנית, תפריט אישי ומעקב באפליקציה. בלי התחייבות ארוכה.</p></details>
+      <details><summary>אני מתחיל לגמרי מאפס. זה מתאים?</summary><p>כן. דווקא בהתחלה הכי חשוב שמישהו יהיה לידך, יראה את הטכניקה ויבנה קצב שאפשר להחזיק.</p></details>
+      <details><summary>זה מתאים גם לנשים?</summary><p>בטח. מתאמנים איתי גברים ונשים, והתוכנית נבנית לפי המטרה של כל אחד ואחת.</p></details>
+      <details><summary>איפה מתאמנים?</summary><p>במכון בראשון לציון. את הפרטים המדויקים שולח בוואטסאפ אחרי שיחת ההיכרות.</p></details>
+      <details><summary>אני לא גר באזור. אפשר בכל זאת?</summary><p>כן, יש גם ליווי מרחוק עם תפריט, תוכנית ומעקב באפליקציה. כותבים לי ונבדוק מה מתאים.</p></details>
+      <details><summary>מה קורה אחרי שאני כותב בוואטסאפ?</summary><p>אני חוזר אישית, שואל כמה שאלות קצרות ונקבע שיחת היכרות. זה הכול.</p></details>
+    </div>
+  </section>
+
+  <section class="wrap final" aria-labelledby="h-final">
+    <h2 id="h-final">מוכנים להתחיל להתאמן יחד?</h2>
+    <p class="sub">שיחה ראשונה בלי התחייבות. ההודעה כבר כתובה, רק לשלוח.</p>
+    <a class="gold wa" data-w="bottom" href="https://wa.me/972537718200">לשיחה איתי בוואטסאפ</a>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>אביאל עמירה, ראשון לציון</span>
+    <nav aria-label="קישורים"><ul>
+      <li><a href="https://instagram.com/avielife1" rel="noopener">אינסטגרם</a></li>
+      <li><a href="https://www.youtube.com/@אביאל_עמירה" rel="noopener">יוטיוב</a></li>
+      <li><a href="accessibility.html">הצהרת נגישות</a></li>
+    </ul></nav>
+  </div>
+</footer>
+
+<a class="fab wa" id="fab" data-w="float" href="https://wa.me/972537718200" aria-label="לכתוב לאביאל בוואטסאפ">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 20.5l1.3-4.2A8.5 8.5 0 1 1 8 19.4z"/><path d="M9 8.6c.2 1.9 1.9 4.6 4.6 5.6l1.2-1.1 1.8.8c-.3 1.1-1.2 1.6-2.2 1.4-3-.6-5.6-3.3-6.2-6.2-.2-1 .4-1.9 1.4-2.2l.8 1.8z"/></svg>
+</a>
+
+<script>
+(function(){
+  var LOG='https://script.google.com/macros/s/AKfycbxSkxJJ1ODs067IOfDkuosXzKX-pVi2W7uTcWKAS-7YFuh8PW9mrjSS8bNC4SaiRTkP/exec';
+  var q={};location.search.slice(1).split('&').forEach(function(p){var i=p.indexOf('=');if(i>0)q[p.slice(0,i)]=decodeURIComponent(p.slice(i+1))});
+  var src=q.utm_source||q.s||(document.referrer.indexOf('instagram')>-1?'ig':'direct');
+  var vid=Math.random().toString(36).slice(2)+Date.now().toString(36),act=0,last=Date.now(),vis=document.visibilityState==='visible';
+  function tick(){var n=Date.now();if(vis)act+=n-last;last=n}
+  function send(ev,x){tick();var b=JSON.stringify({api:'visit',ev:ev,vid:vid,k:'site',r:q.r||'',g:'אתר',src:src,sec:Math.round(act/1000),ua:/iPhone|Android/.test(navigator.userAgent)?'phone':'other',x:x||''});try{navigator.sendBeacon(LOG,new Blob([b],{type:'text/plain'}))}catch(e){}}
+  send('open');
+  document.addEventListener('visibilitychange',function(){tick();vis=document.visibilityState==='visible';if(!vis)send('time')});
+  setTimeout(function(){send('time')},15000);setTimeout(function(){send('time')},60000);
+
+  var msg='היי אביאל, הגעתי מהאתר ואשמח לשמוע על האימונים';
+  document.querySelectorAll('a.wa').forEach(function(a){
+    a.href='https://wa.me/972537718200?text='+encodeURIComponent(msg);
+    a.addEventListener('click',function(){send('wa',a.dataset.w)});
+  });
+
+  var hd=document.getElementById('hd'),fab=document.getElementById('fab');
+  function sc(){var y=scrollY;hd.classList.toggle('on',y>40);fab.classList.toggle('on',y>innerHeight*.8)}
+  addEventListener('scroll',sc,{passive:true});sc();
+
+  // results: tap to play with sound; one at a time
+  var cur=null;
+  document.querySelectorAll('.res button').forEach(function(b){
+    b.addEventListener('click',function(){
+      var v=b.querySelector('video');
+      if(!v){
+        v=document.createElement('video');v.src=b.dataset.v;v.playsInline=true;v.setAttribute('playsinline','');v.preload='auto';
+        v.poster=b.querySelector('img').src;b.querySelector('img').replaceWith(v);
+        v.addEventListener('ended',function(){b.querySelector('.play').hidden=false});
+      }
+      if(cur&&cur!==v){cur.pause();cur.closest('button').querySelector('.play').hidden=false}
+      if(v.paused){v.play();b.querySelector('.play').hidden=true;cur=v}else{v.pause();b.querySelector('.play').hidden=false}
+    });
+  });
+})();
+</script>
+</body>
+</html>

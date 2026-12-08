@@ -129,14 +129,14 @@ h2{font-size:clamp(28px,4.6vw,44px);line-height:1.1;letter-spacing:-.02em;font-w
 .plans-cta{margin-top:30px}
 /* gallery */
 .ba-h{font-size:clamp(22px,3vw,30px);margin-top:56px}
-.ba{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 16px;margin-top:24px}
+.ba{display:flex;flex-wrap:wrap;justify-content:center;gap:28px 16px;margin-top:24px}.ba .pair{flex:0 0 calc((100% - 32px)/3)}
 .pair{margin:0;min-width:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:4px;border-radius:18px;overflow:hidden}
 .pair div{position:relative;aspect-ratio:3/4;background:var(--soft2)}
 .pair img{width:100%;height:100%;object-fit:cover;display:block}
 .pair span{position:absolute;inset:auto 0 0 0;padding:28px 12px 10px;font-size:13px;font-weight:600;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.7))}
 .pair .aft::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--gold);margin-left:6px;vertical-align:middle}
-@media (max-width:900px){.ba{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (max-width:620px){.ba{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:900px){.ba .pair{flex-basis:calc((100% - 16px)/2)}}
+@media (max-width:620px){.ba .pair{flex-basis:100%}}
 .gal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:clamp(150px,22vw,260px);gap:12px;margin-top:28px}
 .gal img{width:100%;height:100%;object-fit:cover;border-radius:18px;background:var(--soft2)}
 .gal img:nth-child(1){grid-row:span 2}.gal img:nth-child(4){grid-row:span 2}
@@ -229,6 +229,7 @@ footer a{color:#d1d1d6;text-decoration:none}
       <figure class="pair"><div><img src="img/ba4-b.jpg" alt="מתאמן לפני התהליך" loading="lazy"><span>לפני</span></div><div><img src="img/ba4-a.jpg" alt="אותו מתאמן אחרי התהליך" loading="lazy"><span class="aft">אחרי</span></div></figure>
       <figure class="pair"><div><img src="img/ba5-b.jpg" alt="מתאמן לפני התהליך" loading="lazy"><span>לפני</span></div><div><img src="img/ba5-a.jpg" alt="אותו מתאמן אחרי התהליך" loading="lazy"><span class="aft">אחרי</span></div></figure>
       <figure class="pair"><div><img src="img/ba6-b.jpg" alt="מתאמן לפני התהליך" loading="lazy"><span>לפני</span></div><div><img src="img/ba6-a.jpg" alt="אותו מתאמן אחרי התהליך" loading="lazy"><span class="aft">אחרי</span></div></figure>
+      <figure class="pair"><div><img src="img/ba7-b.jpg" alt="מתאמן לפני התהליך" loading="lazy"><span>לפני</span></div><div><img src="img/ba7-a.jpg" alt="אותו מתאמן אחרי התהליך" loading="lazy"><span class="aft">אחרי</span></div></figure>
     </div>
   </section>
 

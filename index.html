@@ -107,6 +107,31 @@ h2{font-size:clamp(28px,4.6vw,44px);line-height:1.1;letter-spacing:-.02em;font-w
 .guides span{display:block;font-size:15px;margin-top:10px;font-weight:600}
 @media (max-width:900px){.guides{grid-template-columns:repeat(2,1fr)}}
 
+
+/* plans (Aviel 8.12) */
+.inc{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 40px;margin-top:28px;max-width:860px}
+.inc li{display:flex;gap:12px;align-items:baseline;font-size:17px}
+.inc li:before{content:"";flex:none;width:7px;height:7px;border-radius:50%;background:var(--gold);transform:translateY(-2px)}
+.inc li small{display:block;color:var(--mut);font-size:14px}
+@media (max-width:620px){.inc{grid-template-columns:1fr}}
+.plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px;margin-top:48px}
+.plan{padding:6px 0;display:flex;flex-direction:column;gap:8px;position:relative}
+.plan .len{color:var(--mut);font-size:15px;font-weight:600}
+.plan .pr{font-size:clamp(34px,5vw,46px);font-weight:800;letter-spacing:-.02em;line-height:1}
+.plan .pr small{font-size:16px;font-weight:600;color:var(--mut);margin-right:4px}
+.plan .save{font-size:14px;color:#d1d1d6}
+.plan .tag{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600;color:#fff}.plan .tag:before{content:"";width:7px;height:7px;border-radius:50%;background:var(--gold)}
+@media (max-width:760px){.plans{grid-template-columns:1fr;gap:26px}}
+.note{color:var(--mut);margin-top:18px;max-width:60ch}
+.also{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:30px;margin-top:44px}
+.also h3{font-size:20px}.also p{color:var(--mut);margin-top:6px}
+@media (max-width:620px){.also{grid-template-columns:1fr}}
+.plans-cta{margin-top:30px}
+/* gallery */
+.gal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:clamp(150px,22vw,260px);gap:12px;margin-top:28px}
+.gal img{width:100%;height:100%;object-fit:cover;border-radius:18px;background:var(--soft2)}
+.gal img:nth-child(1){grid-row:span 2}.gal img:nth-child(4){grid-row:span 2}
+@media (max-width:620px){.gal{grid-template-columns:repeat(2,minmax(0,1fr))}.gal img:nth-child(4){grid-row:auto}}
 /* faq */
 .faq{margin-top:26px;max-width:760px}
 .faq details{padding:4px 0;box-shadow:0 1px 0 #1f1f22}
@@ -146,6 +171,7 @@ footer a{color:#d1d1d6;text-decoration:none}
       <li><a href="#how">איך זה עובד</a></li>
       <li><a href="#about">עליי</a></li>
       <li><a href="#guides">מדריכים</a></li>
+      <li><a href="#plans">מסלולים</a></li>
       <li><a href="#faq">שאלות</a></li>
     </ul></nav>
     <a class="ic wa" data-w="header" href="https://wa.me/972537718200" aria-label="לכתוב לאביאל בוואטסאפ">
@@ -160,7 +186,7 @@ footer a{color:#d1d1d6;text-decoration:none}
     <div class="wrap">
       <p class="eyebrow">מאמן כושר ויועץ תזונה</p>
       <h1>לא מאמן אותך מהצד. מתאמן איתך.</h1>
-      <p class="lead">אימון אחד על אחד במכון, תפריט ותוכנית שבנויים בשבילך, ומעקב יומי באפליקציה.</p>
+      <p class="lead">אימון אחד על אחד במכון, תפריט ותוכנית שבנויים בשבילך, זמינות בוואטסאפ כל יום ומעקב באפליקציה.</p>
       <div class="btns">
         <a class="gold wa" data-w="hero" href="https://wa.me/972537718200">לשיחה איתי בוואטסאפ</a>
         <a class="ghost" href="#results">לראות תוצאות</a>
@@ -199,6 +225,34 @@ footer a{color:#d1d1d6;text-decoration:none}
     <img src="img/diff.jpg" alt="אביאל עמירה במכון" loading="lazy">
   </section>
 
+  <section id="plans" class="wrap" aria-labelledby="h-plans">
+    <h2 id="h-plans">מה מקבלים בליווי.</h2>
+    <p class="sub">לא רק אימון. כל מה שצריך כדי שהתוצאה תגיע ותישאר.</p>
+    <ul class="inc">
+      <li><span>אימון משותף איתי במכון<small>אחד על אחד, אני מתאמן לידך</small></span></li>
+      <li><span>תפריט אישי ותוכנית באפליקציה<small>הכול במקום אחד, עם מעקב יומי</small></span></li>
+      <li><span>זמינות בוואטסאפ כל יום<small>שאלות, תמונות של ארוחות, התלבטויות</small></span></li>
+      <li><span>שקילה והיקפים קבועים<small>רואים בדיוק מה זז ומתי</small></span></li>
+      <li><span>עדכון תוכנית כל כמה שבועות<small>לפי ההתקדמות, לא לפי תבנית</small></span></li>
+      <li><span>שיחת סיכום חודשית<small>מה השתנה ומה היעד הבא</small></span></li>
+      <li><span>מדריכים לנסיעה לחו״ל ולאוכל בחוץ<small>איך לא לאבד את מה שבנית</small></span></li>
+      <li><span>ספר מתכונים<small>אוכל טעים שמתאים לתפריט</small></span></li>
+    </ul>
+
+    <div class="plans">
+      <div class="plan"><span class="len">4 חודשים</span><span class="pr">800 ₪<small>לחודש</small></span><span class="save">להתחלה עם התחייבות קצרה</span></div>
+      <div class="plan"><span class="len">6 חודשים</span><span class="pr">700 ₪<small>לחודש</small></span><span class="save">חוסכים 600 ₪ על כל התקופה</span></div>
+      <div class="plan best"><span class="len">שנה</span><span class="pr">600 ₪<small>לחודש</small></span><span class="save">חוסכים 2,400 ₪ על כל התקופה</span><span class="tag">הכי משתלם</span></div>
+    </div>
+    <p class="note">כל המסלולים כוללים לפחות אימון אחד איתי במכון ופגישה חודשית.</p>
+    <div class="plans-cta"><a class="gold wa" data-w="plans" href="https://wa.me/972537718200">לבדוק איזה מסלול מתאים לי</a></div>
+
+    <div class="also">
+      <div><h3>ליווי אונליין מרחוק</h3><p>לא גרים באזור? תפריט, תוכנית, מעקב באפליקציה וזמינות בוואטסאפ, בלי להגיע למכון.</p></div>
+      <div><h3>קורסים ואתגרים</h3><p>תוכניות קצרות וממוקדות, למי שרוצה להתחיל לבד עם כיוון ברור.</p></div>
+    </div>
+  </section>
+
   <section id="how" class="wrap" aria-labelledby="h-how">
     <h2 id="h-how">איך זה עובד.</h2>
     <ol class="steps">
@@ -219,6 +273,19 @@ footer a{color:#d1d1d6;text-decoration:none}
     </div>
   </section>
 
+  <section id="gallery" class="wrap" aria-labelledby="h-gal">
+    <h2 id="h-gal">מהמכון ומהבמה.</h2>
+    <p class="sub">שנים של אימונים ותחרויות בפיתוח גוף טבעי. אותה עבודה אני עושה איתך.</p>
+    <div class="gal">
+      <img src="img/gal-1.jpg" alt="אביאל על במת תחרות פיתוח גוף" loading="lazy">
+      <img src="img/gal-2.jpg" alt="אביאל באימון חתירה עם משקולת" loading="lazy">
+      <img src="img/gal-3.jpg" alt="אביאל מחייך במכון" loading="lazy">
+      <img src="img/gal-4.jpg" alt="אביאל בפוזה על הבמה" loading="lazy">
+      <img src="img/gal-5.jpg" alt="אביאל באימון יד קדמית" loading="lazy">
+      <img src="img/gal-6.jpg" alt="אביאל יושב על ספסל במכון" loading="lazy">
+    </div>
+  </section>
+
   <section id="guides" class="wrap" aria-labelledby="h-guides">
     <h2 id="h-guides">מדריכים חינם.</h2>
     <p class="sub">חמישה מדריכים שכתבתי. פותחים ישר מכאן, בלי הרשמה.</p>
@@ -234,7 +301,7 @@ footer a{color:#d1d1d6;text-decoration:none}
   <section id="faq" class="wrap" aria-labelledby="h-faq">
     <h2 id="h-faq">שאלות שחוזרות.</h2>
     <div class="faq">
-      <details><summary>כמה זה עולה?</summary><p>700 ₪ לחודש, וזה כולל אימונים משותפים במכון, תוכנית, תפריט אישי ומעקב באפליקציה. בלי התחייבות ארוכה.</p></details>
+      <details><summary>כמה זה עולה?</summary><p>יש שלושה מסלולים: 4 חודשים ב־800 ₪ לחודש, 6 חודשים ב־700 ₪ לחודש, ושנה ב־600 ₪ לחודש. כולם כוללים אימון משותף איתי במכון, תפריט ותוכנית באפליקציה, זמינות בוואטסאפ ופגישה חודשית.</p></details>
       <details><summary>אני מתחיל לגמרי מאפס. זה מתאים?</summary><p>כן. דווקא בהתחלה הכי חשוב שמישהו יהיה לידך, יראה את הטכניקה ויבנה קצב שאפשר להחזיק.</p></details>
       <details><summary>זה מתאים גם לנשים?</summary><p>בטח. מתאמנים איתי גברים ונשים, והתוכנית נבנית לפי המטרה של כל אחד ואחת.</p></details>
       <details><summary>איפה מתאמנים?</summary><p>במכון. את המיקום המדויק שולח בוואטסאפ אחרי שיחת ההיכרות.</p></details>

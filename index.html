@@ -197,7 +197,7 @@ footer a{color:#d1d1d6;text-decoration:none}
       <h1>לא מאמן אותך מהצד. מתאמן איתך.</h1>
       <p class="lead">אימון אחד על אחד במכון, תפריט ותוכנית שבנויים בשבילך, זמינות בוואטסאפ כל יום ומעקב באפליקציה.</p>
       <div class="btns">
-        <a class="gold wa" data-w="hero" href="https://wa.me/972537718200">לשיחה איתי בוואטסאפ</a>
+        <a class="gold call" data-w="hero" href="https://aviel112.github.io/sicha/?s=site">שיחת התאמה של 15 דקות</a>
         <a class="ghost" href="#results">לראות תוצאות</a>
       </div>
     </div>
@@ -265,7 +265,7 @@ footer a{color:#d1d1d6;text-decoration:none}
       <div class="plan best"><span class="len">שנה</span><span class="pr">600 ₪<small>לחודש</small></span><span class="save">חוסכים 2,400 ₪ על כל התקופה</span><span class="tag">הכי משתלם</span></div>
     </div>
     <p class="note">כל המסלולים כוללים לפחות אימון אחד איתי במכון ופגישה חודשית.</p>
-    <div class="plans-cta"><a class="gold wa" data-w="plans" href="https://wa.me/972537718200">לבדוק איזה מסלול מתאים לי</a></div>
+    <div class="plans-cta"><a class="gold call" data-w="plans" href="https://aviel112.github.io/sicha/?s=site">לבדוק איזה מסלול מתאים לי</a></div>
 
     <div class="also">
       <div><h3>ליווי אונליין מרחוק</h3><p>לא גרים באזור? תפריט, תוכנית, מעקב באפליקציה וזמינות בוואטסאפ, בלי להגיע למכון.</p></div>
@@ -369,6 +369,8 @@ footer a{color:#d1d1d6;text-decoration:none}
     a.href='https://wa.me/972537718200?text='+encodeURIComponent(msg);
     a.addEventListener('click',function(){send('wa',a.dataset.w)});
   });
+
+  document.querySelectorAll('a.call').forEach(function(a){a.addEventListener('click',function(){send('call',a.dataset.w)})});
 
   var hd=document.getElementById('hd'),fab=document.getElementById('fab');
   function sc(){var y=scrollY;hd.classList.toggle('on',y>40);fab.classList.toggle('on',y>innerHeight*.8)}
